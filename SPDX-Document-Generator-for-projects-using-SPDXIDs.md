@@ -1,6 +1,7 @@
 # Project: SPDX Document Generator for projects using SPDXIDs
 # Author: Ekong Obie Philip
 # Mentors: Kate Stewart, Uday Korlimarla, Matthew Crawford
+# Link to all work done: https://github.com/ekongobie/spdx_id_doc_gen
 
 # Project abstract:
 Forward thinking open source projects are adopting SPDXIDs in source files.
